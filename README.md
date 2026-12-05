@@ -1,0 +1,2 @@
+# Clinical_Dataset_of_Endogenous_and_Exogenous_Factors_Associated_with_Diabetes_Mellitus
+Clinical Dataset of Endogenous and Exogenous Factors Associated with Diabetes Mellitus among Patients in Osun State, Nigeria
